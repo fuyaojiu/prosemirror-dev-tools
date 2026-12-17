@@ -1,6 +1,3 @@
-import React from "react";
-type HighlighterFC = React.FC<{
+export declare const Highlighter: (props: {
     children: string;
-}>;
-export declare const Highlighter: HighlighterFC;
-export {};
+}) => any;

@@ -1,6 +1,8 @@
 import React from "react";
 import "@compiled/react";
-export declare const TabList: React.FC<React.PropsWithChildren>;
+export declare const TabList: ({ children }: {
+    children: React.ReactNode;
+}) => JSX.Element;
 export declare function Tab({ index, children, }: {
     index: string;
     children: React.ReactNode;

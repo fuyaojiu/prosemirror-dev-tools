@@ -1,4 +1,3 @@
-/// <reference types="react" />
 import "@compiled/react";
 import type { Node } from "prosemirror-model";
 export declare function BlockNodeContent(props: {
@@ -8,7 +7,7 @@ export declare function BlockNodeContent(props: {
     onNodeSelected: (data: {
         node: Node;
     }) => void;
-}): JSX.Element | null;
+}): any;
 export declare function BlockNode(props: {
     colors: Record<string, string>;
     node: Node;
@@ -26,4 +25,4 @@ export declare function InlineNode(props: {
         node: Node;
     }) => void;
 }): JSX.Element;
-export default function GraphTab(): JSX.Element | null;
+export default function GraphTab(): any;

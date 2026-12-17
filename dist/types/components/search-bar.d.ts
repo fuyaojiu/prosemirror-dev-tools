@@ -1,6 +1,5 @@
-import React from "react";
 interface SearchBarProps {
     onSearch: (query: string) => void;
 }
-declare const SearchBar: React.FC<SearchBarProps>;
+declare const SearchBar: ({ onSearch }: SearchBarProps) => JSX.Element;
 export default SearchBar;

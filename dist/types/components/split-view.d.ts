@@ -1,8 +1,8 @@
 import React from "react";
-export declare const SplitView: React.FC<{
+export declare const SplitView: ({ children, testId, }: {
     testId?: string;
     children: React.ReactNode;
-}>;
+}) => JSX.Element;
 type SplitViewColProps = {
     grow?: boolean;
     maxWidth?: number;
@@ -11,5 +11,5 @@ type SplitViewColProps = {
     sep?: boolean;
     children: React.ReactNode;
 };
-export declare const SplitViewCol: React.FC<SplitViewColProps>;
+export declare const SplitViewCol: ({ children, sep, grow, noPaddings, minWidth, maxWidth, }: SplitViewColProps) => JSX.Element;
 export {};

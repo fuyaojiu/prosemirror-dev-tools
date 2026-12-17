@@ -17,10 +17,13 @@ import theme from "./theme";
 import { useAtom, useAtomValue } from "jotai";
 import { useNodePicker } from "./state/node-picker";
 
-const CloseButton: React.FC<{
+const CloseButton = ({
+  children,
+  onClick,
+}: {
   onClick: MouseEventHandler<HTMLButtonElement>;
   children: React.ReactNode;
-}> = ({ children, onClick }) => (
+}) => (
   <button
     data-test-id="__prosemirror_devtools_close_button__"
     onClick={onClick}

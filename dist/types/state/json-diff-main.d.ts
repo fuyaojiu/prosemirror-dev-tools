@@ -9,6 +9,6 @@ export declare class JsonDiffMain {
         b: unknown;
     }): Promise<{
         id: string;
-        delta: import("jsondiffpatch").Delta | undefined;
+        delta: import("jsondiffpatch").Delta;
     }>;
 }

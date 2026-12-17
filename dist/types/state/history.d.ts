@@ -30,7 +30,7 @@ type HistoryAction = {
         diffWorker: Promise<JsonDiffMain | JsonDiffWorker>;
     };
 };
-export declare const historyWriteAtom: import("jotai").WritableAtom<null, HistoryAction, Promise<void>> & {
+export declare const historyWriteAtom: import("jotai").WritableAtom<null, [action: HistoryAction], Promise<void>> & {
     init: null;
 };
 export declare function buildSelection(selection: Selection): {

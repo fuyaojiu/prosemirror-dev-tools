@@ -1,8 +1,12 @@
 import React, { MouseEventHandler } from "react";
-declare const Heading: React.FC<React.PropsWithChildren>;
-declare const HeadingWithButton: React.FC<React.PropsWithChildren>;
-declare const HeadingButton: React.FC<{
+declare const Heading: ({ children }: {
+    children: React.ReactNode;
+}) => JSX.Element;
+declare const HeadingWithButton: ({ children }: {
+    children: React.ReactNode;
+}) => JSX.Element;
+declare const HeadingButton: ({ children, onClick, }: {
     onClick: MouseEventHandler<HTMLButtonElement>;
     children: React.ReactNode;
-}>;
+}) => JSX.Element;
 export { Heading, HeadingWithButton, HeadingButton };

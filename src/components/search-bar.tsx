@@ -32,7 +32,7 @@ const searchBarWrapperStyles = css({
   margin: 4,
 });
 
-const SearchBar: React.FC<SearchBarProps> = ({ onSearch }) => {
+const SearchBar = ({ onSearch }: SearchBarProps) => {
   const [query, setQuery] = useState("");
 
   const handleInputChange = useCallback(
@@ -40,7 +40,7 @@ const SearchBar: React.FC<SearchBarProps> = ({ onSearch }) => {
       setQuery(event.target.value);
       onSearch(event.target.value);
     },
-    [onSearch]
+    [onSearch],
   );
 
   const handleSearch = useCallback(() => {
